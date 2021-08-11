@@ -17,5 +17,5 @@ You do not need to build the app unless you need the latest features. Binary rel
 14. Menu: "Run->Build Project (SerialLogger)" or press F11 (Compiled JAR is stored with libs in `dist/` directory)
 15. Menu: "Run->Run Project (SerialLogger)" or press F6
 
-Netbeans uses Apache's ANT to build the program. Unfortunately **ANT on the comnand-line** cannot uses Netbean's `build.xml' out of the box. Importing the project into **Eclipse** is also a manual process. 
+Netbeans uses Apache's ANT to build the program. Unfortunately **ANT on the comnand-line** cannot uses Netbean's `build.xml` out of the box. Importing the project into **Eclipse** is also a manual process. 
  
